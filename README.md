@@ -1,7 +1,6 @@
 # Predicting Fashion Trends using Data Insights
 
 Final-year B.Tech project (Artificial Intelligence & Data Science, Rajasthan Technical University, 2024–25).
-Internal project name: **Retail Alchemy**.
 
 We built a data pipeline for a clothing retail business that turns raw sales files into clean, analysis-ready tables and KPIs. The same pipeline was implemented twice, once on **Azure Databricks** and once on **Microsoft Fabric**, using the Medallion Architecture (Bronze → Silver → Gold).
 
@@ -31,7 +30,7 @@ The pipeline is **metadata-driven**: a schema file lists each source file's colu
 ## Datasets
 
 Eight retail datasets: customers, products, stores, invoices, invoice items, returns, exchanges, and a date calendar with seasons and events.
-The data is synthetic (generated for this project, no real customers) and is included in the `data/` folder along with the schema/metadata file used by the Bronze layer.
+The data is synthetic (generated for this project, no real customers) and is included in the `data/` folder, together with the schema/metadata file `data/Schema_Data/Retail_Schema.csv` used by the Bronze layer.
 
 ## KPIs (Gold layer)
 
@@ -59,6 +58,9 @@ databricks/
   drop_schemas.ipynb                   reset helper
 fabric/
   (same pipeline adapted for a Fabric Lakehouse / OneLake)
+data/
+  *.csv                                synthetic source data (8 files)
+  Schema_Data/Retail_Schema.csv        metadata: columns, data types, primary & unique keys
 tests/
   Transformations.ipynb                cleaning and flagging functions under test
   Unit_Tests.ipynb                     pytest tests for the cleaning logic
@@ -79,8 +81,8 @@ Azure Databricks · Microsoft Fabric (Lakehouse, OneLake) · Azure Data Lake Sto
 
 ## Running it
 
-1. Upload the raw CSV files and the schema/metadata file to the landing folder.
-2. **Databricks:** store the storage-account key in a secret scope, update the placeholders in `adls_mount.ipynb`, run it once, then run `Silver_to_Gold_...`.
+1. Upload the CSV files from `data/` and the schema file from `data/Schema_Data/` to your landing folder.
+2. **Databricks:** store the storage-account key in a secret scope, fill in the placeholders (`<storage-account-name>`, `<container-name>`, secret scope) in `adls_mount.ipynb` and `Libraries_And_Path_...`, run it once, then run `Silver_to_Gold_...`.
 3. **Fabric:** replace `<workspace_id>` and `<lakehouse_id>` in `Libraries_And_Path_...` with your Lakehouse path, then run `Silver_to_Gold_...`.
 
 ## Team
