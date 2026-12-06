@@ -6,6 +6,8 @@ We built a data pipeline for a clothing retail business that turns raw sales fil
 
 ## Architecture
 
+![Pipeline flow chart](Flow%20Chart.png)
+
 ```
 Raw CSV files (landing)
       │
@@ -45,6 +47,18 @@ The data is synthetic (generated for this project, no real customers) and is inc
 - Return rate by product category
 - Holiday season sales
 
+## Power BI dashboards
+
+The Gold tables feed a Power BI report with pages for sales, products, stores and returns.
+
+**Sales overview**: year-to-date and month-to-date sales, retention, top store and the monthly sales trend across seasons.
+
+![Sales overview dashboard](images/dashboard_sales_overview.png)
+
+**Product performance**: best and worst sellers, sales by discount level and gross margin by category.
+
+![Product performance dashboard](images/dashboard_product_performance.png)
+
 ## Repository structure
 
 ```
@@ -61,6 +75,8 @@ fabric/
 data/
   *.csv                                synthetic source data (8 files)
   Schema_Data/Retail_Schema.csv        metadata: columns, data types, primary & unique keys
+images/
+  dashboard screenshots
 tests/
   Transformations.ipynb                cleaning and flagging functions under test
   Unit_Tests.ipynb                     pytest tests for the cleaning logic
