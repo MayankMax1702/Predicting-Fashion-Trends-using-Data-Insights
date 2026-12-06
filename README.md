@@ -1,2 +1,88 @@
-# Predicting-Fashion-Trends-using-Data-Insights
-Predicting Fashion Trends using Data Insights: end-to-end Medallion Architecture pipeline on Azure Databricks &amp; Microsoft Fabric (PySpark, Delta Lake, pytest, Power BI)
+# Predicting Fashion Trends using Data Insights
+
+Final-year B.Tech project (Artificial Intelligence & Data Science, Rajasthan Technical University, 2024–25).
+Internal project name: **Retail Alchemy**.
+
+We built a data pipeline for a clothing retail business that turns raw sales files into clean, analysis-ready tables and KPIs. The same pipeline was implemented twice, once on **Azure Databricks** and once on **Microsoft Fabric**, using the Medallion Architecture (Bronze → Silver → Gold).
+
+## Architecture
+
+```
+Raw CSV files (landing)
+      │
+      ▼
+BRONZE   schema applied from a metadata file (data types, primary & unique keys)
+         invalid / duplicate records flagged and written to an error log
+      │
+      ▼
+SILVER   cleaning functions in PySpark (dates, datetimes, integers, floats,
+         names, phone numbers, emails), stored as Delta tables
+      │
+      ▼
+GOLD     star schema: dimension tables + Fact_Sales and Fact_Exchange_and_Return
+         KPI queries for reporting
+      │
+      ▼
+Power BI dashboards (seasonal and product sales trends)
+```
+
+The pipeline is **metadata-driven**: a schema file lists each source file's columns, target data types, primary key and unique-key combination. The Bronze notebooks read this file and build the schema at runtime, so a new source file can be added without changing code.
+
+## Datasets
+
+Eight retail datasets: customers, products, stores, invoices, invoice items, returns, exchanges, and a date calendar with seasons and events.
+The raw data is not included in this repository.
+
+## KPIs (Gold layer)
+
+- Total revenue by season
+- Sales growth rate (year-over-year)
+- Average transaction value by store
+- Top 10 best-selling products by quantity
+- Product category performance by season
+- Gross margin by product
+- Customer lifetime value (CLV)
+- Customer retention rate
+- Return rate by product category
+- Holiday season sales
+
+## Repository structure
+
+```
+databricks/
+  adls_mount.ipynb                     mount ADLS Gen2 container (key read from a secret scope)
+  Libraries_And_Path_...ipynb          imports, storage paths, schemas for each layer
+  File_Formats_And_Processing_...ipynb schema-builder and file-reading helpers
+  Raw_to_Bronze_...ipynb               load raw files, apply schema, error log
+  Bronze_To_Silver_...ipynb            cleaning and Delta tables
+  Silver_to_Gold_...ipynb              star schema and KPIs
+  drop_schemas.ipynb                   reset helper
+fabric/
+  (same pipeline adapted for a Fabric Lakehouse / OneLake)
+tests/
+  Transformations.ipynb                cleaning and flagging functions under test
+  Unit_Tests.ipynb                     pytest tests for the cleaning logic
+```
+
+Notebooks call each other with `%run`, in this order:
+`Libraries_And_Path → File_Formats_And_Processing → Raw_to_Bronze → Bronze_To_Silver → Silver_to_Gold`.
+Running `Silver_to_Gold` runs the full chain.
+
+## Testing
+
+`tests/Unit_Tests.ipynb` uses **pytest** (parametrized tests) to check:
+deletion flag on primary key, deletion flag on duplicate unique keys, Bronze error-log comments, and cleaning of date, datetime, integer, float and string columns.
+
+## Tech stack
+
+Azure Databricks · Microsoft Fabric (Lakehouse, OneLake) · Azure Data Lake Storage Gen2 · PySpark · Spark SQL · Delta Lake · pytest · Power BI
+
+## Running it
+
+1. Upload the raw CSV files and the schema/metadata file to the landing folder.
+2. **Databricks:** store the storage-account key in a secret scope, update the placeholders in `adls_mount.ipynb`, run it once, then run `Silver_to_Gold_...`.
+3. **Fabric:** replace `<workspace_id>` and `<lakehouse_id>` in `Libraries_And_Path_...` with your Lakehouse path, then run `Silver_to_Gold_...`.
+
+## Team
+
+Group project by three students. Uploaded to GitHub in December 2026; notebook outputs and credentials have been removed.
