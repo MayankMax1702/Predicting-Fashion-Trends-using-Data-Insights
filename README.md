@@ -57,7 +57,7 @@ The Gold tables feed a Power BI report with pages for sales, products, stores an
 
 **Product performance**: best and worst sellers, sales by discount level and gross margin by category.
 
-![Product performance dashboard](images/dashboard_product_performance.png)
+![Product performance dashboard](images/Product_performance.png)
 
 ## Repository structure
 
