@@ -31,7 +31,7 @@ The pipeline is **metadata-driven**: a schema file lists each source file's colu
 ## Datasets
 
 Eight retail datasets: customers, products, stores, invoices, invoice items, returns, exchanges, and a date calendar with seasons and events.
-The raw data is not included in this repository.
+The data is synthetic (generated for this project, no real customers) and is included in the `data/` folder along with the schema/metadata file used by the Bronze layer.
 
 ## KPIs (Gold layer)
 
