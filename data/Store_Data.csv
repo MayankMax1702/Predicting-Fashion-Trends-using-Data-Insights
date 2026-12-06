@@ -1,0 +1,56 @@
+Store_ID,Store_Name,Region,City,State,Store_Type
+NULL,,Central,Indore,Madhya Pradesh,Outlet
+0,Store 46 - Faridabad,North,Faridabad,Haryana,NULL
+,Store 36 - Patna,123,Patna,Bihar,Mall
+,Store 36 - Patna,North,Patna,,Mall
+NULL,Store 30 - Nashik,West,NA,Maharashtra,Outlet
+STORE_9R0LTS,Store 1 - Meerut,North,Meerut,Uttar Pradesh,HighStreet
+STORE_ZDOSFB,Store 2 - Agra,North,Agra,Uttar Pradesh,Outlet
+STORE_G05XP5,Store 3 - Ahmedabad,West,Ahmedabad,Gujarat,Mall
+STORE_PZZC7O,Store 4 - Agra,North,Agra,Uttar Pradesh,Mall
+STORE_1TX48B,Store 5 - Ludhiana,North,Ludhiana,Punjab,Mall
+STORE_24AHPQ,Store 6 - Pimpri-Chinchwad,West,Pimpri-Chinchwad,Maharashtra,HighStreet
+STORE_O8Q347,Store 7 - Chennai,South,Chennai,Tamil Nadu,Outlet
+STORE_OTMNXM,Store 8 - Lucknow,North,Lucknow,Uttar Pradesh,Mall
+STORE_CHA9UR,Store 9 - Kanpur,North,Kanpur,Uttar Pradesh,Mall
+STORE_NJFYYN,Store 10 - Nashik,West,Nashik,Maharashtra,Outlet
+STORE_M3GJ74,Store 11 - Thane,West,Thane,Maharashtra,Mall
+STORE_ANED3S,Store 12 - Indore,Central,Indore,Madhya Pradesh,Outlet
+STORE_2YINUF,Store 13 - Pune,West,Pune,Maharashtra,Mall
+STORE_AAHV4R,Store 14 - Jaipur,Other,Jaipur,Rajasthan,Mall
+STORE_HGU4OP,Store 15 - Ghaziabad,North,Ghaziabad,Uttar Pradesh,Mall
+STORE_443VAD,Store 16 - Hyderabad,South,Hyderabad,Telangana,Mall
+STORE_DKSOGX,Store 17 - Kanpur,North,Kanpur,Uttar Pradesh,Mall
+STORE_WB86I6,Store 18 - Pimpri-Chinchwad,West,Pimpri-Chinchwad,Maharashtra,Mall
+STORE_BMCPXB,Store 19 - Visakhapatnam,South,Visakhapatnam,Andhra Pradesh,Outlet
+STORE_9NHI4Z,Store 20 - Delhi,North,Delhi,Delhi,Mall
+STORE_A329UA,Store 21 - Faridabad,North,Faridabad,Haryana,Mall
+STORE_QS1ERF,Store 22 - Thane,West,Thane,Maharashtra,HighStreet
+STORE_T0C6Z1,Store 23 - Visakhapatnam,South,Visakhapatnam,Andhra Pradesh,Mall
+STORE_KNEAG8,Store 24 - Indore,Central,Indore,Madhya Pradesh,Outlet
+STORE_H2C90Y,Store 25 - Pimpri-Chinchwad,West,Pimpri-Chinchwad,Maharashtra,HighStreet
+STORE_ZWQWD5,Store 26 - Lucknow,North,Lucknow,Uttar Pradesh,Outlet
+STORE_3MA6A2,Store 27 - Chennai,South,Chennai,Tamil Nadu,Outlet
+STORE_G06K8Z,Store 28 - Lucknow,North,Lucknow,Uttar Pradesh,Mall
+STORE_Z8ZV11,Store 29 - Chennai,South,Chennai,Tamil Nadu,HighStreet
+STORE_QPB4QX,Store 30 - Nashik,West,Nashik,Maharashtra,Outlet
+STORE_DN0JXI,Store 31 - Nashik,West,Nashik,Maharashtra,Mall
+STORE_2OVN76,Store 32 - Jaipur,Other,Jaipur,Rajasthan,HighStreet
+STORE_XXJIZV,Store 33 - Indore,Central,Indore,Madhya Pradesh,HighStreet
+STORE_9MJU3P,Store 34 - Kolkata,East,Kolkata,West Bengal,Mall
+STORE_RMM6LT,Store 35 - Agra,North,Agra,Uttar Pradesh,HighStreet
+STORE_UYVE7H,Store 36 - Patna,East,Patna,Bihar,Mall
+STORE_7XZHSS,Store 37 - Mumbai,West,Mumbai,Maharashtra,Mall
+STORE_QL36R4,Store 38 - Faridabad,North,Faridabad,Haryana,Mall
+STORE_VPUU9N,Store 39 - Meerut,North,Meerut,Uttar Pradesh,Mall
+STORE_9PM4SP,Store 40 - Agra,North,Agra,Uttar Pradesh,HighStreet
+STORE_48LDVG,Store 41 - Pimpri-Chinchwad,West,Pimpri-Chinchwad,Maharashtra,Mall
+STORE_G64W3B,Store 42 - Ghaziabad,North,Ghaziabad,Uttar Pradesh,Mall
+STORE_COL8AL,Store 43 - Chennai,South,Chennai,Tamil Nadu,HighStreet
+STORE_JP84MA,Store 44 - Nagpur,West,Nagpur,Maharashtra,Outlet
+STORE_RJOP58,Store 45 - Chennai,South,Chennai,Tamil Nadu,HighStreet
+STORE_Y5DPQD,Store 46 - Faridabad,North,Faridabad,Haryana,HighStreet
+STORE_DOH00H,Store 47 - Lucknow,North,Lucknow,Uttar Pradesh,Mall
+STORE_25P526,Store 48 - Nashik,West,Nashik,Maharashtra,Outlet
+STORE_MLFK5K,Store 49 - Vadodara,West,Vadodara,Gujarat,Mall
+STORE_G29FHJ,Store 50 - Indore,Central,Indore,Madhya Pradesh,Outlet
